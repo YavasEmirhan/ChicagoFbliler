@@ -1,18 +1,9 @@
 (function(){
   var b=document.getElementById('menuBtn'),m=document.getElementById('menu');
-  var home=document.getElementById('view-home'),board=document.getElementById('view-board');
-  var links=[].slice.call(m.querySelectorAll('ul a')),base='Chicago Fenerbahçeliler Derneği';
   function setMenu(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Kapat':'Menü'}
   b.addEventListener('click',function(){setMenu(!m.classList.contains('open'))});
   m.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
-  function route(){
-    var id=location.hash.slice(1),isB=id==='yonetim-kurulu';
-    home.hidden=isB;board.hidden=!isB;document.title=isB?'Yönetim Kurulu | '+base:base;
-    links.forEach(function(a){a.setAttribute('aria-current',isB&&a.getAttribute('href')==='#yonetim-kurulu'?'true':'false')});
-    if(isB)window.scrollTo(0,0);else{var el=id&&document.getElementById(id);if(el)el.scrollIntoView();else if(!id)window.scrollTo(0,0)}
-  }
-  window.addEventListener('hashchange',route);route();
   [].forEach.call(document.querySelectorAll('.flip'),function(f){f.addEventListener('click',function(){f.setAttribute('aria-pressed',f.getAttribute('aria-pressed')==='true'?'false':'true')})});
   var tb=document.getElementById('tvBtn'),tv=document.getElementById('tv');
   if(tb)tb.addEventListener('click',function(){

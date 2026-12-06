@@ -5,9 +5,17 @@ Chicago Fenerbahçeliler Derneği ana sitesi. Statik bir sitedir: derleme adım�
 ## Klasör yapısı
 
 ```
-index.html            Ana sayfa ve Yönetim Kurulu görünümü (#yonetim-kurulu)
+index.html            Ana sayfa
+dernek.html           Dernek
+etkinlikler.html      Etkinlikler ve FB TV
+yonetim-kurulu.html   Yönetim Kurulu
+iletisim.html         İletişim ve sık sorulanlar
+uyelik.html           Üyelik (başvuru paneline yönlendirir)
+network.html          Network (network paneline yönlendirir)
+404.html              Bulunamayan sayfa
+sitemap.xml
 assets/css/style.css  Tüm stiller
-assets/js/main.js     Menü, sayfa geçişi, dönen kartlar, FB TV oynatıcısı
+assets/js/main.js     Menü, dönen kartlar, FB TV oynatıcısı, 3B madalyon
 assets/img/           Açılış görseli (hero.*) ve dernek logosu (logo.*)
 favicon.png           Sekme simgesi (dernek logosu)
 apple-touch-icon.png  Telefon ana ekran simgesi
@@ -28,8 +36,8 @@ robots.txt
 
 ## İçerik güncellemek
 
-- Etkinlikler: `index.html` içinde `id="etkinlikler"` bölümündeki `.ev` satırları.
-- Yönetim kurulu: `index.html` içinde `id="view-board"` bölümündeki `.row` kartları. Fotoğraf gelince `.ph` içindeki baş harfler yerine `<img>` konur.
+- Etkinlikler: `etkinlikler.html` içindeki `.ev` satırları. Ana sayfada ilk iki etkinlik ayrıca yer alır.
+- Yönetim kurulu: `yonetim-kurulu.html` içindeki `.row` kartları. Ana sayfadaki üç isim ayrıca güncellenir. Fotoğraf gelince `.ph` içindeki baş harfler yerine `<img>` konur.
 - FB TV: `assets/js/main.js` içindeki YouTube liste kimliği.
 
 ## Dernekten beklenenler
@@ -37,3 +45,5 @@ robots.txt
 - Yönetim kurulunun tam listesi, fotoğraflar ve kısa özgeçmişler
 - Etkinlik fotoğrafları
 - Açılış görselindeki arma kullanımı için kulüp onayı
+
+Üst menü ve alt bilgi her sayfada tekrarlanır; birinde yapılan değişiklik diğer sayfalara da işlenmelidir.

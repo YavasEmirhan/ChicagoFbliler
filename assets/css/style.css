@@ -306,3 +306,19 @@ body{background:var(--deep)}
 }
 @media (prefers-reduced-transparency:reduce){.top{background:var(--deep)}}
 .dark .coin{filter:none}
+
+/* ---- çok sayfalı yapı ---- */
+.nav ul a[aria-current="page"],.nav .btn[aria-current="page"]{opacity:1;color:#fff}
+.nav ul a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--yellow)}
+.nav .btn-wline[aria-current="page"]{background:rgba(255,255,255,.3)}
+.more{margin-top:32px}
+.about .more{margin-top:28px}
+.page-head h1{font-weight:700;letter-spacing:-.04em;line-height:1.02;font-size:clamp(2.75rem,7vw,5.5rem);color:#fff}
+.card.solo{border-radius:var(--r)}
+.card.solo.navy{background:var(--navy);color:var(--on)}
+.card.solo.navy h3{color:#fff}
+.card.solo.navy .steps li{border-top-color:var(--line-d)}
+.card.solo.navy .steps li::before{background:var(--gold-l);color:var(--deep)}
+.card.solo.navy .where{color:var(--on-mute)}
+.bg-ivory .faq details{background:#fff}
+@media (max-width:900px){.nav ul a[aria-current="page"]{box-shadow:none;color:var(--yellow)}}
